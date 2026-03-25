@@ -1,0 +1,50 @@
+<html>
+  <head>
+    <title>Animation</title>
+    <style>
+      .one {
+        height: 200px;
+        width: 200px;
+        background-color: plum;
+        text-align: center;
+        animation-name: hello;
+        animation-duration: 4s;
+        font-size: 100px;
+        position: relative;
+      }
+      /*@keyframes hello {
+        from {
+          background-color: blueviolet;
+        }
+        to {
+          background-color: brown;
+        }
+      }*/
+      @keyframes hello {
+        0% {
+          top: 0px;
+          left: 0px;
+        }
+        25% {
+          top: 0px;
+          left: 200px;
+        }
+        50% {
+          top: 200px;
+          left: 200px;
+        }
+        75% {
+          top: 200px;
+          left: 0px;
+        }
+        100% {
+          top: 0px;
+          left: 0px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="one">1</div>
+  </body>
+</html>
